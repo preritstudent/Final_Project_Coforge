@@ -1,0 +1,17 @@
+2026-02-11 23:04:05 INFO  stepdefinitions.Steps - Opening BlazeDemo website
+2026-02-11 23:04:09 INFO  stepdefinitions.Steps - Clicking find flight 
+2026-02-11 23:04:12 INFO  stepdefinitions.Steps - Reached booking page succesfully
+2026-02-11 23:06:28 INFO  stepdefinitions.Steps - Clicking find flight 
+2026-02-11 23:06:33 INFO  stepdefinitions.Steps - Reached booking page succesfully
+2026-02-13 20:18:07 INFO  stepdefinitions.ValidateSteps - Clicking find flight 
+2026-02-13 20:18:09 INFO  stepdefinitions.ValidateSteps - Reached booking page succesfully
+2026-02-13 20:31:45 INFO  stepdefinitions.ValidateSteps - Clicking find flight 
+2026-02-13 20:31:47 INFO  stepdefinitions.ValidateSteps - Reached booking page succesfully
+2026-02-13 20:35:54 INFO  stepdefinitions.ValidateSteps - Clicking find flight 
+2026-02-13 20:35:55 INFO  stepdefinitions.ValidateSteps - Reached booking page succesfully
+2026-02-13 20:41:31 INFO  stepdefinitions.ValidateSteps - Clicking find flight 
+2026-02-13 20:41:32 INFO  stepdefinitions.ValidateSteps - Reached booking page succesfully
+2026-02-13 20:43:05 INFO  stepdefinitions.ValidateSteps - Clicking find flight 
+2026-02-13 20:43:07 INFO  stepdefinitions.ValidateSteps - Reached booking page succesfully
+2026-02-13 20:49:17 INFO  stepdefinitions.ValidateSteps - Clicking find flight 
+2026-02-13 20:49:19 INFO  stepdefinitions.ValidateSteps - Reached booking page succesfully
